@@ -1,0 +1,495 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Coupon Products",
+    "Coupon Customers",
+    "Coupon Orders",
+    "Coupon Payments",
+    "Coupon Return Requests"
+  ],
+  "departments": [
+    "Store Admin",
+    "Cashier",
+    "Sales Manager",
+    "Inventory Clerk"
+  ],
+  "records": [
+    {
+      "title": "Coupon Catalog Product",
+      "description": "Product Code: CP-2026-0001 | Name: Aarav Sharma | Category: Coupon Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Coupon Discount Campaign",
+      "description": "Product Code: CP-2026-0002 | Name: Diya Patel | Category: Coupon Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Coupon Delivery Request",
+      "description": "Product Code: CP-2026-0003 | Name: Rohan Mehta | Category: Coupon Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Coupon POS Order",
+      "description": "Product Code: CP-2026-0004 | Name: Ananya Rao | Category: Coupon Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Coupon Catalog Product",
+      "description": "Product Code: CP-2026-0005 | Name: Kabir Singh | Category: Coupon Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Coupon Discount Campaign",
+      "description": "Product Code: CP-2026-0006 | Name: Isha Nair | Category: Coupon Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Coupon Delivery Request",
+      "description": "Product Code: CP-2026-0007 | Name: Arjun Verma | Category: Coupon Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Coupon POS Order",
+      "description": "Product Code: CP-2026-0008 | Name: Meera Iyer | Category: Coupon Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Coupon Catalog Product",
+      "description": "Product Code: CP-2026-0009 | Name: Vivaan Joshi | Category: Coupon Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Coupon Discount Campaign",
+      "description": "Product Code: CP-2026-0010 | Name: Sara Khan | Category: Coupon Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Process Order",
+      "amount": 100,
+      "note": "Process Order for coupon management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Handle Return",
+      "amount": 200,
+      "note": "Handle Return for coupon management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Update Store Offer",
+      "amount": 300,
+      "note": "Update Store Offer for coupon management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "CouponProduct",
+      "plural": "Coupon Products",
+      "route": "/coupon-products",
+      "seed": [
+        {
+          "productCode": "CP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Coupon Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "sku": "CP-2026-0001",
+          "price": 1250,
+          "stock": 14,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Coupon Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "sku": "CP-2026-0002",
+          "price": 2500,
+          "stock": 21,
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "productCode": "CP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Coupon Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "sku": "CP-2026-0003",
+          "price": 3750,
+          "stock": 28,
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "productCode": "CP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Coupon Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "sku": "CP-2026-0004",
+          "price": 5000,
+          "stock": 35,
+          "title": "Coupon POS Order"
+        },
+        {
+          "productCode": "CP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Coupon Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "sku": "CP-2026-0005",
+          "price": 6250,
+          "stock": 42,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Coupon Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "sku": "CP-2026-0006",
+          "price": 7500,
+          "stock": 49,
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "productCode": "CP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Coupon Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "sku": "CP-2026-0007",
+          "price": 8750,
+          "stock": 56,
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "productCode": "CP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Coupon Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "sku": "CP-2026-0008",
+          "price": 10000,
+          "stock": 63,
+          "title": "Coupon POS Order"
+        },
+        {
+          "productCode": "CP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Coupon Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "sku": "CP-2026-0009",
+          "price": 11250,
+          "stock": 70,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Coupon Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "sku": "CP-2026-0010",
+          "price": 12500,
+          "stock": 77,
+          "title": "Coupon Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CouponCustomer",
+      "plural": "Coupon Customers",
+      "route": "/coupon-customers",
+      "seed": [
+        {
+          "customerCode": "CC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Coupon Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "loyaltyPoints": "Northstar Operations Coupon Customer 1",
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "customerCode": "CC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Coupon Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "loyaltyPoints": "Greenfield Services Coupon Customer 2",
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "customerCode": "CC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Coupon Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "loyaltyPoints": "BluePeak Solutions Coupon Customer 3",
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "customerCode": "CC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Coupon Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "loyaltyPoints": "MetroCare Group Coupon Customer 4",
+          "title": "Coupon POS Order"
+        },
+        {
+          "customerCode": "CC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Coupon Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "loyaltyPoints": "Sunrise Associates Coupon Customer 5",
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "customerCode": "CC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Coupon Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "loyaltyPoints": "Vertex Admin Office Coupon Customer 6",
+          "title": "Coupon Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CouponOrder",
+      "plural": "Coupon Orders",
+      "route": "/coupon-orders",
+      "seed": [
+        {
+          "orderCode": "CO-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Coupon Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "orderNo": "CO-2026-0001",
+          "orderDate": "2026-05-01",
+          "orderValue": 1250,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "orderCode": "CO-2026-0002",
+          "name": "Diya Patel",
+          "category": "Coupon Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "orderNo": "CO-2026-0002",
+          "orderDate": "2026-05-02",
+          "orderValue": 2500,
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "orderCode": "CO-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Coupon Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "orderNo": "CO-2026-0003",
+          "orderDate": "2026-05-03",
+          "orderValue": 3750,
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "orderCode": "CO-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Coupon Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "orderNo": "CO-2026-0004",
+          "orderDate": "2026-05-04",
+          "orderValue": 5000,
+          "title": "Coupon POS Order"
+        },
+        {
+          "orderCode": "CO-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Coupon Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "orderNo": "CO-2026-0005",
+          "orderDate": "2026-05-05",
+          "orderValue": 6250,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "orderCode": "CO-2026-0006",
+          "name": "Isha Nair",
+          "category": "Coupon Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "orderNo": "CO-2026-0006",
+          "orderDate": "2026-05-06",
+          "orderValue": 7500,
+          "title": "Coupon Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CouponPayment",
+      "plural": "Coupon Payments",
+      "route": "/coupon-payments",
+      "seed": [
+        {
+          "paymentCode": "CP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Coupon Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "paymentNo": "CP-2026-0001",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Active",
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "paymentCode": "CP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Coupon Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "paymentNo": "CP-2026-0002",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Pending Review",
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "paymentCode": "CP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Coupon Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "paymentNo": "CP-2026-0003",
+          "paymentMethod": "Closed",
+          "paymentStatus": "Approved",
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "paymentCode": "CP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Coupon Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "paymentNo": "CP-2026-0004",
+          "paymentMethod": "Active",
+          "paymentStatus": "In Progress",
+          "title": "Coupon POS Order"
+        },
+        {
+          "paymentCode": "CP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Coupon Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "paymentNo": "CP-2026-0005",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Closed",
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "paymentCode": "CP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Coupon Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "paymentNo": "CP-2026-0006",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Escalated",
+          "title": "Coupon Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CouponReturnRequest",
+      "plural": "Coupon Return Requests",
+      "route": "/coupon-return-requests",
+      "seed": [
+        {
+          "returnRequestCode": "CRR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Coupon Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "returnNo": "CRR-2026-0001",
+          "reason": "Northstar Operations Coupon Return Request 1",
+          "refundAmount": 1250,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Coupon Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "returnNo": "CRR-2026-0002",
+          "reason": "Greenfield Services Coupon Return Request 2",
+          "refundAmount": 2500,
+          "title": "Coupon Discount Campaign"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Coupon Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "returnNo": "CRR-2026-0003",
+          "reason": "BluePeak Solutions Coupon Return Request 3",
+          "refundAmount": 3750,
+          "title": "Coupon Delivery Request"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Coupon Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "returnNo": "CRR-2026-0004",
+          "reason": "MetroCare Group Coupon Return Request 4",
+          "refundAmount": 5000,
+          "title": "Coupon POS Order"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Coupon Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "returnNo": "CRR-2026-0005",
+          "reason": "Sunrise Associates Coupon Return Request 5",
+          "refundAmount": 6250,
+          "title": "Coupon Catalog Product"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Coupon Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "returnNo": "CRR-2026-0006",
+          "reason": "Vertex Admin Office Coupon Return Request 6",
+          "refundAmount": 7500,
+          "title": "Coupon Discount Campaign"
+        }
+      ]
+    }
+  ]
+}

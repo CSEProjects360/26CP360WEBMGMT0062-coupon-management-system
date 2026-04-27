@@ -1,0 +1,5 @@
+node_modules
+dist
+.npm-cache
+*.sqlite
+package-lock.json

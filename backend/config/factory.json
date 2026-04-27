@@ -1,0 +1,30 @@
+{
+  "projectName": "coupon-management-system",
+  "template": "management",
+  "projectCategory": {
+    "id": "web",
+    "displayName": "Web Application",
+    "description": "Browser-based projects with frontend, backend APIs, database, Docker, documentation, and screenshots."
+  },
+  "stack": {
+    "id": "html-nodejs",
+    "displayName": "HTML + Tailwind + Node.js",
+    "frontend": "html-tailwind",
+    "frontendDisplayName": "HTML + Tailwind",
+    "backend": "nodejs-express",
+    "starter": "html-nodejs-starter",
+    "status": "implemented"
+  },
+  "database": {
+    "id": "postgres",
+    "displayName": "PostgreSQL",
+    "typeormType": "postgres",
+    "driverPackage": "pg",
+    "dockerService": "postgres",
+    "dockerImage": "postgres:16-alpine",
+    "defaultPort": 5432,
+    "hostPort": 55432,
+    "status": "implemented"
+  },
+  "generatedAt": "2026-04-27T03:07:56.625Z"
+}
